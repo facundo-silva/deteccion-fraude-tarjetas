@@ -21,3 +21,7 @@ Python · pandas · scikit-learn · matplotlib · Google Colab
 ## Cómo ejecutarlo
 Abrí el notebook en Google Colab y ejecutá todas las celdas.
 Los datos se descargan automáticamente desde Kaggle.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/facundo-silva/deteccion-fraude-tarjetas/blob/main/deteccion_fraude_tarjetas.ipynb)
+
+Datos: [Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) (Kaggle, ULB)
